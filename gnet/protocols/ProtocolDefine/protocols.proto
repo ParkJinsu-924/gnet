@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+package protocol;
+
+import "google/protobuf/any.proto";
+
+option go_package = "../;protocols";
+
+message Packet {
+  google.protobuf.Any any_message = 1;
+}
+
+message CreateRoom {
+  int32 payload1 = 1;
+  int32 payload2 = 2;
+}
+
+message ResultCreateRoom {
+  string payload1 = 1;
+}
+
+message EnterRoom {
+  int32 payload1 = 1;
+  int32 payload2 = 2;
+  int32 payload3 = 3;
+}
+
+message ResultEnterRoom {
+  string payload1 = 1;
+}
