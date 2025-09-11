@@ -1,0 +1,28 @@
+# Go 빌드 결과물 및 테스트 바이너리
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# 실행 파일 폴더 (예: bin, build)
+bin/
+build/
+
+# 의존성 디렉토리 (특정 프로젝트에 따라 적용)
+# vendor/
+
+# IDE 및 에디터 설정 파일
+.idea/
+.vscode/
+*.swp
+
+# 로그 및 임시 파일
+*.log
+*.tmp
+
+# OS에서 생성하는 파일
+.DS_Store
+Thumbs.db

@@ -1,4 +1,4 @@
-module net_client
+module gnet_client
 
 require (
 	github.com/panjf2000/gnet/v2 v2.9.3
